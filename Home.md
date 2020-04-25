@@ -45,7 +45,7 @@
 		</ul></li>
 	<li>Fuentes de datos:
 		<ul>
-			<li>Datos globales <strong>SRK</strong>:&nbsp;&nbsp;<a href="https://www.kaggle.com/sudalairajkumar/novel-corona-virus-2019-dataset#covid_19_data.csv">https://www.kaggle.com/sudalairajkumar/novel-corona-virus-2019-dataset#covid_19_data.csv</a>
+			<li>Datos globales <strong>github.com</strong>:&nbsp;&nbsp;<a href="https://github.com/datasets/covid-19">https://github.com/datasets/covid-19</a>
 			</li>
 			<li>Datos nacionales, <strong>Ministerio de Sanidad Reino de España</strong>:&nbsp;<a href="https://covid19.isciii.es/">https://covid19.isciii.es/</a>
 			</li>
