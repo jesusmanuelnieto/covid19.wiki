@@ -14,7 +14,7 @@
 
 <p align="center"><img style="vertical-align: middle; display: block; margin-left: auto; margin-right: auto;" src="https://etani.es/images/lenguajes/tidyverse.jpeg" alt="tidyverse" width="351" height="250" />
 </p>
-<p>Antes de continuar, indicar que este estudio lo realizo en condición de ingeniero informático, experto en desarrollo de soluciones fullstack, por este motivo, me he centrado en la adquisición, limpieza, de datos, dejando y exportando un dataframe cuadrado donde por cada línea tendremos una observación y por cada columna, una variable.&nbsp;</p>
+<p>Antes de continuar, indicar que este estudio lo realizo en condición de ingeniero informático, experto en desarrollo de soluciones fullstack, por este motivo, me he centrado en la adquisición, limpieza, de datos, dejando y exportando un data frame cuadrado donde por cada línea tendremos una observación y por cada columna, una variable.&nbsp;</p>
 <p>He calculado algunas variables, que se comentarán en el detallado del estudio, con una breve explicación del motivo de la misma. Por tanto, en ningún caso pretende ser un estudio que tenga validez alguna más allá de un entrenamiento en mis estudios sobre análisis de datos.&nbsp;&nbsp;</p>
 <p>Como nota final, indicar que, se hace un detallado de Castilla y León y Salamanca, dado que es la ciudad donde vivo.&nbsp;</p>
 <p>Para el análisis he utilizado la siguiente infraestructura técnica:&nbsp;</p>
