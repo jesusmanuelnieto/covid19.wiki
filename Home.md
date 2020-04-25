@@ -1,4 +1,7 @@
 <p>Aprovechando los recientes acontecimientos ocurridos a nivel mundial, se presta una muy buena oportunidad de poder realizar un análisis de datos a aquellas personas que comenzamos a dar nuestros primeros pasos en este apasionante mundo de la estadística.&nbsp;</p>
+<p> Para la visualización de datos, he creado unas vistas, en mi web personal desde las cuales poder descargar tanto datos, como gráficas, en la dirección <a href="https://etani.es/index.php/analisis-de-datos">https://etani.es/index.php/analisis-de-datos</a>
+
+
 <p>La motivación viene dada por la posibilidad&nbsp; de poder generar visualizaciones y modelos, en base a un acontecimiento que por desgracia, en este momento está "vivo", cada día se van sumando datos y más datos, que nos obligan a revisar los modelos realizados. Poder visualizar los mismos y hacernos preguntas, generar hipótesis de trabajo, y poder aceptar o rechazar las mismas, a través de:</p>
 <ul>
 	<li>Las noticias diarias en medios de comunicación.</li>
